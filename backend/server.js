@@ -1,7 +1,7 @@
 // server.js - El cerebro de la Clínica Dr. White
 
 // 1. Importar las librerías necesarias
-require('dotenv').config({ path: '../.env' }); // Cargar las variables secretas del archivo .env
+require('dotenv').config(); // Cargar las variables secretas del archivo .env (por defecto busca en la misma carpeta)
 const express = require('express');
 const cors = require('cors');
 const { createClient } = require('@supabase/supabase-js'); // Cliente para hablar con la base de datos
