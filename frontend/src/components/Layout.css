@@ -1,0 +1,122 @@
+/* frontend/src/components/Layout.css */
+.layout-container {
+    display: flex;
+    height: 100vh;
+    font-family: 'Arial', sans-serif;
+    background-color: #f8f9fa; /* Fondo gris claro general */
+}
+
+/* --- BARRA LATERAL (SIDEBAR) --- */
+.sidebar {
+    width: 250px;
+    background-color: white;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    border-right: 1px solid #eee;
+    flex-shrink: 0; /* Evita que la barra se encoja */
+}
+
+.brand {
+    display: flex;
+    align-items: center;
+    margin-bottom: 30px;
+    color: #d63384; /* Color rosado principal */
+    font-weight: bold;
+    font-size: 1.2rem;
+}
+
+.brand-logo {
+    font-size: 1.5rem;
+    margin-right: 10px;
+}
+
+.menu-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    flex-grow: 1; /* Ocupa el espacio disponible */
+}
+
+.menu-item {
+    margin-bottom: 10px;
+}
+
+.menu-link {
+    display: flex;
+    align-items: center;
+    text-decoration: none;
+    color: #555;
+    padding: 10px;
+    border-radius: 8px;
+    transition: all 0.2s ease;
+}
+
+.menu-link:hover, .menu-link.active {
+    background-color: #f8d7da; /* Fondo rosado claro al pasar el mouse */
+    color: #d63384; /* Texto rosado */
+}
+
+.menu-icon {
+    margin-right: 10px;
+    font-size: 1.1rem;
+}
+
+.sidebar-footer {
+    margin-top: auto; /* Empuja el pie de página hacia abajo */
+}
+
+.btn-logout {
+    width: 100%;
+    padding: 10px;
+    border: none;
+    border-radius: 8px;
+    background-color: #dc3545; /* Rojo para cerrar sesión */
+    color: white;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 10px;
+}
+
+.user-info {
+    display: flex;
+    align-items: center;
+    padding-top: 10px;
+    border-top: 1px solid #eee;
+}
+
+.user-avatar {
+    width: 35px;
+    height: 35px;
+    background-color: #d63384;
+    color: white;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-right: 10px;
+    font-weight: bold;
+}
+
+.user-details {
+    font-size: 0.9rem;
+}
+
+.user-name {
+    font-weight: bold;
+    color: #333;
+}
+
+.user-role {
+    color: #777;
+    font-size: 0.8rem;
+}
+
+/* --- ÁREA DE CONTENIDO PRINCIPAL --- */
+.main-content {
+    flex-grow: 1;
+    padding: 30px;
+    overflow-y: auto; /* Permite scroll si el contenido es muy largo */
+}
